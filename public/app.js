@@ -9,9 +9,15 @@ const REFRESH_MS = 60_000;
 // GitHub's CDN, so the site itself never rebuilds when data updates. Locally we
 // just read the committed copy.
 const IS_LOCAL = ['localhost', '127.0.0.1', ''].includes(location.hostname);
-const DATA_URL = IS_LOCAL
-  ? 'data/matrix.json'
-  : 'https://raw.githubusercontent.com/iamtayweisheng-ctrl/fxstrength/data/matrix.json';
+// Live strength data. In production a Cloudflare Pages Function serves it
+// same-origin off the edge (fast, cacheable), proxying the `data` branch below.
+// RAW_URL is kept as a fallback: if the same-origin copy is ever missing or
+// clearly stale (e.g. a static file served because the Function isn't live), we
+// refetch the data branch directly so the meter always shows live data.
+// Locally we just read the committed copy.
+const RAW_URL = 'https://raw.githubusercontent.com/iamtayweisheng-ctrl/fxstrength/data/matrix.json';
+const DATA_URL = IS_LOCAL ? 'data/matrix.json' : '/data/matrix.json';
+const STALE_FALLBACK_MS = 2 * 60 * 60 * 1000;   // >2h old ⇒ treat as stale, use RAW_URL
 const CCY_NAME = {
   USD: 'US Dollar', EUR: 'Euro', JPY: 'Yen', GBP: 'Pound', AUD: 'Aussie',
   CHF: 'Franc', CAD: 'Loonie', NZD: 'Kiwi', XAU: 'Gold', XAG: 'Silver', BTC: 'Bitcoin',
@@ -482,11 +488,29 @@ function renderCharts(intra) {
   drawChart();
 }
 
+// Fetch the matrix same-origin (edge-cached via the Pages Function). If that
+// copy is missing or clearly stale, fall back to the raw data branch once so the
+// meter always shows live data even if the Function isn't live.
+async function getJSON(url) {
+  const r = await fetch(url);                 // default cache mode: first paint can hydrate from a fresh cached copy
+  if (!r.ok) throw new Error('HTTP ' + r.status);
+  return r.json();
+}
+function isStale(m) {
+  const t = m && m.generated_at ? Date.parse(m.generated_at) : NaN;
+  return !isNaN(t) && (Date.now() - t) > STALE_FALLBACK_MS;
+}
+async function fetchMatrix() {
+  const matrix = await getJSON(DATA_URL);
+  if (!IS_LOCAL && isStale(matrix)) {
+    try { return await getJSON(RAW_URL + '?t=' + Date.now()); } catch (e) { /* keep same-origin copy */ }
+  }
+  return matrix;
+}
+
 async function load() {
   try {
-    const r = await fetch(DATA_URL + '?t=' + Date.now(), { cache: 'no-store' });
-    if (!r.ok) throw new Error('HTTP ' + r.status);
-    const matrix = await r.json();
+    const matrix = await fetchMatrix();
     lastMatrix = matrix;
     render(matrix);
     renderRisk(matrix);

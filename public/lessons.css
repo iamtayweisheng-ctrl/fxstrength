@@ -104,7 +104,11 @@ main.lesson h1 {
   cursor: pointer; padding: 0 6px;
 }
 .annobar-x:hover { color: var(--ink); }
-.annobar.hidden { display: none; }
+/* `hidden` collapses after a click; `annobar-dismissed` (set on <html> by an
+   inline head script before the bar paints) prevents the paint-then-collapse
+   shift for returning visitors who already dismissed it (CLS). */
+.annobar.hidden,
+html.annobar-dismissed .annobar { display: none; }
 #pp-home { scroll-margin-top: 74px; }
 
 /* ── back-to-top button ──────────────────────────────── */

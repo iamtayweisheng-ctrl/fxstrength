@@ -136,7 +136,7 @@ h2 { font-size: 18px; margin: 0 0 8px; }
   display: grid;
   grid-template-columns: 68px repeat(3, 1fr);
   gap: 8px;
-  min-height: 480px;      /* reserve space so the grid doesn't shift layout on hydrate (CLS) */
+  min-height: 500px;      /* reserve the full rendered height (header + 11 rows ≈ 499px) so the grid doesn't shift layout on hydrate (CLS) */
 }
 .gcell { min-width: 0; }
 /* subtle divider above the non-fiat assets (gold/silver/BTC) block */

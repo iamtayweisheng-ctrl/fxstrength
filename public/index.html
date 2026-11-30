@@ -20,8 +20,20 @@
   <meta name="twitter:title" content="Free Live Currency Strength Meter — FX, Gold, Silver & Bitcoin" />
   <meta name="twitter:description" content="See which currencies are strong right now — intraday, daily & weekly, plus gold, silver & Bitcoin. Free." />
   <meta name="twitter:image" content="https://fxstrength.org/og.svg" />
-  <link rel="stylesheet" href="styles.css?v=10" />
+  <link rel="stylesheet" href="styles.css?v=11" />
   <link rel="stylesheet" href="/lessons.css?v=a152af6a" />
+  <!-- Decide the announcement bar's visibility BEFORE it paints, so a returning
+       visitor who dismissed it never sees it flash then collapse (CLS). Mirrors
+       the dismiss logic in the body script below — keep ANNOBAR_V / MAXAGE in sync. -->
+  <script>
+  (function(){try{
+    var ANNOBAR_V=2, MAXAGE=30*24*60*60*1000;
+    var raw=localStorage.getItem('fxs_annobar'); if(!raw) return;
+    var st=null; try{ st=JSON.parse(raw); }catch(e){ st={v:1,ts:0}; }
+    if(st && st.v>=ANNOBAR_V && (Date.now()-(st.ts||0))<MAXAGE)
+      document.documentElement.classList.add('annobar-dismissed');
+  }catch(e){}})();
+  </script>
   <!-- Plausible analytics (privacy-friendly; tagged-events build enables custom goals) -->
   <script defer data-domain="fxstrength.org" src="https://plausible.io/js/script.tagged-events.js"></script>
   <script>window.plausible=window.plausible||function(){(window.plausible.q=window.plausible.q||[]).push(arguments)}</script>
