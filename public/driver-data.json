@@ -1,8 +1,8 @@
 {
-  "as_of_risk": "2026-11-27",
-  "as_of_rates_us": "2026-11-27",
-  "as_of_slow": "2026-09",
-  "generated": "2026-12-01T10:23:30Z",
+  "as_of_risk": "2026-12-01",
+  "as_of_rates_us": "2026-11-30",
+  "as_of_slow": "2026-10",
+  "generated": "2026-12-02T16:34:43Z",
   "windows": {
     "daily": "~30 days (matches strength meter)",
     "weekly": "~26 weeks"
@@ -17,7 +17,7 @@
             "key": "yield",
             "label": "Yield advantage",
             "colour": "amber",
-            "reason": "Yield edge steady (-3bp)",
+            "reason": "Yield edge steady (+2bp)",
             "weight": 0.515,
             "beta": 0.398
           },
@@ -33,7 +33,7 @@
             "key": "risk",
             "label": "Risk sentiment",
             "colour": "amber",
-            "reason": "Risk roughly flat (VIX +2.7 over 1m)",
+            "reason": "Risk roughly flat (VIX -1.6 over 1m)",
             "weight": 0.191,
             "beta": 0.159
           }
@@ -46,7 +46,7 @@
             "key": "risk",
             "label": "Risk sentiment",
             "colour": "amber",
-            "reason": "Risk roughly flat (VIX +2.7 over 1m)",
+            "reason": "Risk roughly flat (VIX -1.6 over 1m)",
             "weight": 0.786,
             "beta": 0.405
           },
@@ -67,7 +67,7 @@
             "key": "risk",
             "label": "Risk sentiment",
             "colour": "amber",
-            "reason": "Risk roughly flat (VIX +2.7 over 1m)",
+            "reason": "Risk roughly flat (VIX -1.6 over 1m)",
             "weight": 0.531,
             "beta": 0.493
           },
@@ -75,7 +75,7 @@
             "key": "yield",
             "label": "Yield advantage",
             "colour": "amber",
-            "reason": "Yield edge steady (-3bp)",
+            "reason": "Yield edge steady (+2bp)",
             "weight": 0.275,
             "beta": 0.256
           },
@@ -96,7 +96,7 @@
             "key": "risk",
             "label": "Risk sentiment",
             "colour": "amber",
-            "reason": "Risk roughly flat (VIX +2.7 over 1m)",
+            "reason": "Risk roughly flat (VIX -1.6 over 1m)",
             "weight": 0.531,
             "beta": 0.432
           },
@@ -104,7 +104,7 @@
             "key": "yield",
             "label": "Yield advantage",
             "colour": "amber",
-            "reason": "Yield edge steady (-3bp)",
+            "reason": "Yield edge steady (+2bp)",
             "weight": 0.256,
             "beta": 0.212
           },
@@ -125,7 +125,7 @@
             "key": "yield",
             "label": "Yield advantage",
             "colour": "amber",
-            "reason": "Yield edge steady (+3bp)",
+            "reason": "Yield edge steady (-2bp)",
             "weight": 0.406,
             "beta": 0.369
           },
@@ -133,7 +133,7 @@
             "key": "risk",
             "label": "Risk sentiment",
             "colour": "amber",
-            "reason": "Risk roughly flat (VIX +2.7 over 1m)",
+            "reason": "Risk roughly flat (VIX -1.6 over 1m)",
             "weight": 0.377,
             "beta": 0.342
           },
@@ -154,7 +154,7 @@
             "key": "yield",
             "label": "Yield advantage",
             "colour": "amber",
-            "reason": "Yield edge steady (-3bp)",
+            "reason": "Yield edge steady (+2bp)",
             "weight": 0.346,
             "beta": 0.387
           },
@@ -162,7 +162,7 @@
             "key": "risk",
             "label": "Risk sentiment",
             "colour": "amber",
-            "reason": "Risk roughly flat (VIX +2.7 over 1m)",
+            "reason": "Risk roughly flat (VIX -1.6 over 1m)",
             "weight": 0.302,
             "beta": 0.337
           },
@@ -191,7 +191,7 @@
             "key": "yield",
             "label": "Yield advantage",
             "colour": "amber",
-            "reason": "Yield edge steady (-3bp)",
+            "reason": "Yield edge steady (+2bp)",
             "weight": 0.674,
             "beta": 0.317
           },
@@ -212,7 +212,7 @@
             "key": "yield",
             "label": "Yield advantage",
             "colour": "amber",
-            "reason": "Yield edge steady (-3bp)",
+            "reason": "Yield edge steady (+2bp)",
             "weight": 1.0,
             "beta": 0.463
           }
@@ -221,63 +221,63 @@
     },
     "weekly": {
       "EUR": {
-        "tilt": -0.159,
+        "tilt": -0.24,
         "drivers": [
           {
             "key": "yield",
             "label": "Yield advantage",
             "colour": "amber",
-            "reason": "Yield edge steady (-3bp)",
+            "reason": "Yield edge steady (+1bp)",
             "weight": 0.515,
             "beta": 0.398
           },
           {
             "key": "iron",
             "label": "Global risk cycle",
-            "colour": "amber",
-            "reason": "Global risk cycle roughly flat",
+            "colour": "red",
+            "reason": "Global risk cycle softening \u2014 weighs on EUR",
             "weight": 0.295,
             "beta": 0.24
           },
           {
             "key": "risk",
             "label": "Risk sentiment",
-            "colour": "red",
-            "reason": "Risk-off (VIX +8.0 over 6m) \u2014 weighs on EUR",
+            "colour": "amber",
+            "reason": "Risk roughly flat (VIX +3.2 over 6m)",
             "weight": 0.191,
             "beta": 0.159
           }
         ]
       },
       "GBP": {
-        "tilt": -0.405,
+        "tilt": -0.129,
         "drivers": [
           {
             "key": "risk",
             "label": "Risk sentiment",
-            "colour": "red",
-            "reason": "Risk-off (VIX +8.0 over 6m) \u2014 weighs on GBP",
+            "colour": "amber",
+            "reason": "Risk roughly flat (VIX +3.2 over 6m)",
             "weight": 0.786,
             "beta": 0.405
           },
           {
             "key": "iron",
             "label": "Global risk cycle",
-            "colour": "amber",
-            "reason": "Global risk cycle roughly flat",
+            "colour": "red",
+            "reason": "Global risk cycle softening \u2014 weighs on GBP",
             "weight": 0.214,
             "beta": 0.129
           }
         ]
       },
       "AUD": {
-        "tilt": -0.493,
+        "tilt": -0.191,
         "drivers": [
           {
             "key": "risk",
             "label": "Risk sentiment",
-            "colour": "red",
-            "reason": "Risk-off (VIX +8.0 over 6m) \u2014 weighs on AUD",
+            "colour": "amber",
+            "reason": "Risk roughly flat (VIX +3.2 over 6m)",
             "weight": 0.531,
             "beta": 0.493
           },
@@ -285,28 +285,28 @@
             "key": "yield",
             "label": "Yield advantage",
             "colour": "amber",
-            "reason": "Yield edge steady (-5bp)",
+            "reason": "Yield edge steady (-1bp)",
             "weight": 0.275,
             "beta": 0.256
           },
           {
             "key": "iron",
             "label": "Iron ore / commodities",
-            "colour": "amber",
-            "reason": "Commodity demand roughly flat",
+            "colour": "red",
+            "reason": "Commodity demand softening \u2014 weighs on AUD",
             "weight": 0.194,
             "beta": 0.191
           }
         ]
       },
       "NZD": {
-        "tilt": -0.22,
+        "tilt": 0.032,
         "drivers": [
           {
             "key": "risk",
             "label": "Risk sentiment",
-            "colour": "red",
-            "reason": "Risk-off (VIX +8.0 over 6m) \u2014 weighs on NZD",
+            "colour": "amber",
+            "reason": "Risk roughly flat (VIX +3.2 over 6m)",
             "weight": 0.531,
             "beta": 0.432
           },
@@ -314,73 +314,73 @@
             "key": "yield",
             "label": "Yield advantage",
             "colour": "green",
-            "reason": "Yield edge widening (+7bp) \u2014 supports NZD",
+            "reason": "Yield edge widening (+11bp) \u2014 supports NZD",
             "weight": 0.256,
             "beta": 0.212
           },
           {
             "key": "iron",
             "label": "Commodity cycle",
-            "colour": "amber",
-            "reason": "Commodity cycle roughly flat",
+            "colour": "red",
+            "reason": "Commodity cycle softening \u2014 weighs on NZD",
             "weight": 0.213,
             "beta": 0.18
           }
         ]
       },
       "USD": {
-        "tilt": 0.342,
+        "tilt": 0.199,
         "drivers": [
           {
             "key": "yield",
             "label": "Yield advantage",
             "colour": "amber",
-            "reason": "Yield edge steady (+9bp)",
+            "reason": "Yield edge steady (+5bp)",
             "weight": 0.406,
             "beta": 0.369
           },
           {
             "key": "risk",
             "label": "Risk sentiment",
-            "colour": "green",
-            "reason": "Risk-on (VIX +8.0 over 6m) \u2014 supports USD",
+            "colour": "amber",
+            "reason": "Risk roughly flat (VIX +3.2 over 6m)",
             "weight": 0.377,
             "beta": 0.342
           },
           {
             "key": "iron",
             "label": "Global risk cycle",
-            "colour": "amber",
-            "reason": "Global risk cycle roughly flat",
+            "colour": "green",
+            "reason": "Global risk cycle firming \u2014 supports USD",
             "weight": 0.217,
             "beta": 0.199
           }
         ]
       },
       "CAD": {
-        "tilt": -0.559,
+        "tilt": -0.038,
         "drivers": [
           {
             "key": "yield",
             "label": "Yield advantage",
-            "colour": "amber",
-            "reason": "Yield edge steady (-3bp)",
+            "colour": "green",
+            "reason": "Yield edge widening (+1bp) \u2014 supports CAD",
             "weight": 0.346,
             "beta": 0.387
           },
           {
             "key": "risk",
             "label": "Risk sentiment",
-            "colour": "red",
-            "reason": "Risk-off (VIX +8.0 over 6m) \u2014 weighs on CAD",
+            "colour": "amber",
+            "reason": "Risk roughly flat (VIX +3.2 over 6m)",
             "weight": 0.302,
             "beta": 0.337
           },
           {
             "key": "iron",
             "label": "Commodity cycle",
-            "colour": "amber",
-            "reason": "Commodity cycle roughly flat",
+            "colour": "red",
+            "reason": "Commodity cycle softening \u2014 weighs on CAD",
             "weight": 0.182,
             "beta": 0.203
           },
@@ -395,21 +395,21 @@
         ]
       },
       "CHF": {
-        "tilt": 0.0,
+        "tilt": -0.17,
         "drivers": [
           {
             "key": "yield",
             "label": "Yield advantage",
             "colour": "amber",
-            "reason": "Yield edge steady (-28bp)",
+            "reason": "Yield edge steady (-24bp)",
             "weight": 0.674,
             "beta": 0.317
           },
           {
             "key": "iron",
             "label": "Global risk cycle",
-            "colour": "amber",
-            "reason": "Global risk cycle roughly flat",
+            "colour": "red",
+            "reason": "Global risk cycle softening \u2014 weighs on CHF",
             "weight": 0.326,
             "beta": 0.17
           }
@@ -422,7 +422,7 @@
             "key": "yield",
             "label": "Yield advantage",
             "colour": "red",
-            "reason": "Yield edge narrowing (-40bp) \u2014 weighs on JPY",
+            "reason": "Yield edge narrowing (-35bp) \u2014 weighs on JPY",
             "weight": 1.0,
             "beta": 0.463
           }
