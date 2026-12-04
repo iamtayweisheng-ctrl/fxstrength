@@ -1,8 +1,8 @@
 {
   "as_of_risk": "2026-12-02",
-  "as_of_rates_us": "2026-12-01",
+  "as_of_rates_us": "2026-12-02",
   "as_of_slow": "2026-10",
-  "generated": "2026-12-03T21:20:09Z",
+  "generated": "2026-12-04T10:31:09Z",
   "windows": {
     "daily": "~30 days (matches strength meter)",
     "weekly": "~26 weeks"
@@ -11,13 +11,13 @@
   "periods": {
     "daily": {
       "EUR": {
-        "tilt": -0.398,
+        "tilt": -0.239,
         "drivers": [
           {
             "key": "yield",
             "label": "Yield advantage",
             "colour": "red",
-            "reason": "Yield edge narrowing (-16bp) \u2014 weighs on EUR",
+            "reason": "Yield edge narrowing (-23bp) \u2014 weighs on EUR",
             "weight": 0.515,
             "beta": 0.398
           },
@@ -32,21 +32,21 @@
           {
             "key": "risk",
             "label": "Risk sentiment",
-            "colour": "amber",
-            "reason": "Risk roughly flat (VIX +1.8 over 1m)",
+            "colour": "green",
+            "reason": "Risk-on (VIX -9.8 over 1m) \u2014 supports EUR",
             "weight": 0.191,
             "beta": 0.159
           }
         ]
       },
       "GBP": {
-        "tilt": 0.0,
+        "tilt": 0.405,
         "drivers": [
           {
             "key": "risk",
             "label": "Risk sentiment",
-            "colour": "amber",
-            "reason": "Risk roughly flat (VIX +1.8 over 1m)",
+            "colour": "green",
+            "reason": "Risk-on (VIX -9.8 over 1m) \u2014 supports GBP",
             "weight": 0.786,
             "beta": 0.405
           },
@@ -61,13 +61,13 @@
         ]
       },
       "AUD": {
-        "tilt": -0.256,
+        "tilt": 0.237,
         "drivers": [
           {
             "key": "risk",
             "label": "Risk sentiment",
-            "colour": "amber",
-            "reason": "Risk roughly flat (VIX +1.8 over 1m)",
+            "colour": "green",
+            "reason": "Risk-on (VIX -9.8 over 1m) \u2014 supports AUD",
             "weight": 0.531,
             "beta": 0.493
           },
@@ -75,7 +75,7 @@
             "key": "yield",
             "label": "Yield advantage",
             "colour": "red",
-            "reason": "Yield edge narrowing (-16bp) \u2014 weighs on AUD",
+            "reason": "Yield edge narrowing (-23bp) \u2014 weighs on AUD",
             "weight": 0.275,
             "beta": 0.256
           },
@@ -90,13 +90,13 @@
         ]
       },
       "NZD": {
-        "tilt": -0.212,
+        "tilt": 0.22,
         "drivers": [
           {
             "key": "risk",
             "label": "Risk sentiment",
-            "colour": "amber",
-            "reason": "Risk roughly flat (VIX +1.8 over 1m)",
+            "colour": "green",
+            "reason": "Risk-on (VIX -9.8 over 1m) \u2014 supports NZD",
             "weight": 0.531,
             "beta": 0.432
           },
@@ -104,7 +104,7 @@
             "key": "yield",
             "label": "Yield advantage",
             "colour": "red",
-            "reason": "Yield edge narrowing (-16bp) \u2014 weighs on NZD",
+            "reason": "Yield edge narrowing (-23bp) \u2014 weighs on NZD",
             "weight": 0.256,
             "beta": 0.212
           },
@@ -119,21 +119,21 @@
         ]
       },
       "USD": {
-        "tilt": 0.369,
+        "tilt": 0.027,
         "drivers": [
           {
             "key": "yield",
             "label": "Yield advantage",
             "colour": "green",
-            "reason": "Yield edge widening (+16bp) \u2014 supports USD",
+            "reason": "Yield edge widening (+23bp) \u2014 supports USD",
             "weight": 0.406,
             "beta": 0.369
           },
           {
             "key": "risk",
             "label": "Risk sentiment",
-            "colour": "amber",
-            "reason": "Risk roughly flat (VIX +1.8 over 1m)",
+            "colour": "red",
+            "reason": "Risk-off (VIX -9.8 over 1m) \u2014 weighs on USD",
             "weight": 0.377,
             "beta": 0.342
           },
@@ -148,21 +148,21 @@
         ]
       },
       "CAD": {
-        "tilt": -0.387,
+        "tilt": -0.272,
         "drivers": [
           {
             "key": "yield",
             "label": "Yield advantage",
             "colour": "red",
-            "reason": "Yield edge narrowing (-16bp) \u2014 weighs on CAD",
+            "reason": "Yield edge narrowing (-23bp) \u2014 weighs on CAD",
             "weight": 0.346,
             "beta": 0.387
           },
           {
             "key": "risk",
             "label": "Risk sentiment",
-            "colour": "amber",
-            "reason": "Risk roughly flat (VIX +1.8 over 1m)",
+            "colour": "green",
+            "reason": "Risk-on (VIX -9.8 over 1m) \u2014 supports CAD",
             "weight": 0.302,
             "beta": 0.337
           },
@@ -177,8 +177,8 @@
           {
             "key": "oil",
             "label": "Oil (WTI)",
-            "colour": "amber",
-            "reason": "Oil roughly flat",
+            "colour": "red",
+            "reason": "Oil falling \u2014 weighs on CAD",
             "weight": 0.17,
             "beta": 0.222
           }
@@ -191,7 +191,7 @@
             "key": "yield",
             "label": "Yield advantage",
             "colour": "red",
-            "reason": "Yield edge narrowing (-16bp) \u2014 weighs on CHF",
+            "reason": "Yield edge narrowing (-23bp) \u2014 weighs on CHF",
             "weight": 0.674,
             "beta": 0.317
           },
@@ -212,7 +212,7 @@
             "key": "yield",
             "label": "Yield advantage",
             "colour": "red",
-            "reason": "Yield edge narrowing (-16bp) \u2014 weighs on JPY",
+            "reason": "Yield edge narrowing (-23bp) \u2014 weighs on JPY",
             "weight": 1.0,
             "beta": 0.463
           }
@@ -221,13 +221,13 @@
     },
     "weekly": {
       "EUR": {
-        "tilt": -0.24,
+        "tilt": -0.081,
         "drivers": [
           {
             "key": "yield",
             "label": "Yield advantage",
             "colour": "amber",
-            "reason": "Yield edge steady (-14bp)",
+            "reason": "Yield edge steady (-7bp)",
             "weight": 0.515,
             "beta": 0.398
           },
@@ -242,21 +242,21 @@
           {
             "key": "risk",
             "label": "Risk sentiment",
-            "colour": "amber",
-            "reason": "Risk roughly flat (VIX +3.0 over 6m)",
+            "colour": "green",
+            "reason": "Risk-on (VIX -3.1 over 6m) \u2014 supports EUR",
             "weight": 0.191,
             "beta": 0.159
           }
         ]
       },
       "GBP": {
-        "tilt": -0.129,
+        "tilt": 0.276,
         "drivers": [
           {
             "key": "risk",
             "label": "Risk sentiment",
-            "colour": "amber",
-            "reason": "Risk roughly flat (VIX +3.0 over 6m)",
+            "colour": "green",
+            "reason": "Risk-on (VIX -3.1 over 6m) \u2014 supports GBP",
             "weight": 0.786,
             "beta": 0.405
           },
@@ -271,21 +271,21 @@
         ]
       },
       "AUD": {
-        "tilt": -0.447,
+        "tilt": 0.302,
         "drivers": [
           {
             "key": "risk",
             "label": "Risk sentiment",
-            "colour": "amber",
-            "reason": "Risk roughly flat (VIX +3.0 over 6m)",
+            "colour": "green",
+            "reason": "Risk-on (VIX -3.1 over 6m) \u2014 supports AUD",
             "weight": 0.531,
             "beta": 0.493
           },
           {
             "key": "yield",
             "label": "Yield advantage",
-            "colour": "red",
-            "reason": "Yield edge narrowing (-16bp) \u2014 weighs on AUD",
+            "colour": "amber",
+            "reason": "Yield edge steady (-9bp)",
             "weight": 0.275,
             "beta": 0.256
           },
@@ -300,13 +300,13 @@
         ]
       },
       "NZD": {
-        "tilt": -0.18,
+        "tilt": 0.252,
         "drivers": [
           {
             "key": "risk",
             "label": "Risk sentiment",
-            "colour": "amber",
-            "reason": "Risk roughly flat (VIX +3.0 over 6m)",
+            "colour": "green",
+            "reason": "Risk-on (VIX -3.1 over 6m) \u2014 supports NZD",
             "weight": 0.531,
             "beta": 0.432
           },
@@ -314,7 +314,7 @@
             "key": "yield",
             "label": "Yield advantage",
             "colour": "amber",
-            "reason": "Yield edge steady (-4bp)",
+            "reason": "Yield edge steady (+3bp)",
             "weight": 0.256,
             "beta": 0.212
           },
@@ -329,21 +329,21 @@
         ]
       },
       "USD": {
-        "tilt": 0.568,
+        "tilt": -0.143,
         "drivers": [
           {
             "key": "yield",
             "label": "Yield advantage",
-            "colour": "green",
-            "reason": "Yield edge widening (+20bp) \u2014 supports USD",
+            "colour": "amber",
+            "reason": "Yield edge steady (+13bp)",
             "weight": 0.406,
             "beta": 0.369
           },
           {
             "key": "risk",
             "label": "Risk sentiment",
-            "colour": "amber",
-            "reason": "Risk roughly flat (VIX +3.0 over 6m)",
+            "colour": "red",
+            "reason": "Risk-off (VIX -3.1 over 6m) \u2014 weighs on USD",
             "weight": 0.377,
             "beta": 0.342
           },
@@ -358,21 +358,21 @@
         ]
       },
       "CAD": {
-        "tilt": -0.425,
+        "tilt": -0.088,
         "drivers": [
           {
             "key": "yield",
             "label": "Yield advantage",
             "colour": "amber",
-            "reason": "Yield edge steady (-14bp)",
+            "reason": "Yield edge steady (-7bp)",
             "weight": 0.346,
             "beta": 0.387
           },
           {
             "key": "risk",
             "label": "Risk sentiment",
-            "colour": "amber",
-            "reason": "Risk roughly flat (VIX +3.0 over 6m)",
+            "colour": "green",
+            "reason": "Risk-on (VIX -3.1 over 6m) \u2014 supports CAD",
             "weight": 0.302,
             "beta": 0.337
           },
@@ -395,13 +395,13 @@
         ]
       },
       "CHF": {
-        "tilt": -0.487,
+        "tilt": -0.17,
         "drivers": [
           {
             "key": "yield",
             "label": "Yield advantage",
-            "colour": "red",
-            "reason": "Yield edge narrowing (-39bp) \u2014 weighs on CHF",
+            "colour": "amber",
+            "reason": "Yield edge steady (-32bp)",
             "weight": 0.674,
             "beta": 0.317
           },
@@ -422,7 +422,7 @@
             "key": "yield",
             "label": "Yield advantage",
             "colour": "red",
-            "reason": "Yield edge narrowing (-50bp) \u2014 weighs on JPY",
+            "reason": "Yield edge narrowing (-44bp) \u2014 weighs on JPY",
             "weight": 1.0,
             "beta": 0.463
           }
