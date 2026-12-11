@@ -1,17 +1,17 @@
 {
   "_metals_note": "Principled weights (established gold/silver macro), not yet data-calibrated. Real yields dominant, USD second, risk-off (haven) third. Silver more risk-sensitive; its risk relationship is least certain \u2014 recalibrate when price data available.",
-  "as_of_metals": "2026-12-08",
-  "generated": "2026-12-10T10:16:34Z",
+  "as_of_metals": "2026-12-09",
+  "generated": "2026-12-11T10:50:37Z",
   "metals_periods": {
     "daily": {
       "XAU": {
-        "tilt": -0.1,
+        "tilt": 0.2,
         "drivers": [
           {
             "key": "realyield",
             "label": "Real yields (US 10Y)",
-            "colour": "amber",
-            "reason": "Real yields roughly flat",
+            "colour": "green",
+            "reason": "Real yields falling \u2014 supports XAU",
             "weight": 0.5,
             "beta": 0.5
           },
@@ -26,29 +26,29 @@
           {
             "key": "risk",
             "label": "Risk sentiment",
-            "colour": "green",
-            "reason": "Risk-off \u2014 supports XAU (haven)",
+            "colour": "amber",
+            "reason": "Risk sentiment roughly flat",
             "weight": 0.2,
             "beta": 0.2
           }
         ]
       },
       "XAG": {
-        "tilt": 0.07,
+        "tilt": 0.17,
         "drivers": [
           {
             "key": "realyield",
             "label": "Real yields (US 10Y)",
-            "colour": "amber",
-            "reason": "Real yields roughly flat",
+            "colour": "green",
+            "reason": "Real yields falling \u2014 supports XAG",
             "weight": 0.4,
             "beta": 0.45
           },
           {
             "key": "risk",
             "label": "Risk sentiment",
-            "colour": "green",
-            "reason": "Risk-off \u2014 supports XAG (haven)",
+            "colour": "amber",
+            "reason": "Risk sentiment roughly flat",
             "weight": 0.35,
             "beta": 0.35
           },
