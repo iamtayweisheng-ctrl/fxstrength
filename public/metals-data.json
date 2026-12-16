@@ -1,7 +1,7 @@
 {
   "_metals_note": "Principled weights (established gold/silver macro), not yet data-calibrated. Real yields dominant, USD second, risk-off (haven) third. Silver more risk-sensitive; its risk relationship is least certain \u2014 recalibrate when price data available.",
-  "as_of_metals": "2026-12-11",
-  "generated": "2026-12-15T15:58:48Z",
+  "as_of_metals": "2026-12-14",
+  "generated": "2026-12-16T09:45:23Z",
   "metals_periods": {
     "daily": {
       "XAU": {
