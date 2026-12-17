@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T09:48:23Z",
+  "generated": "2026-12-17T01:44:58Z",
   "source": "ForexFactory weekly calendar (High-impact)",
   "note": "This week's high-impact events, mapped to the meter's drivers. Context, not signals.",
   "order": [
@@ -184,7 +184,7 @@
         "day": "Wed",
         "date": "2026-12-17T00:30:00+00:00",
         "when": "upcoming",
-        "forecast": "23.0K",
+        "forecast": "21.5K",
         "previous": "-43.5K",
         "actual": "",
         "surprise": null
