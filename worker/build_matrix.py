@@ -84,6 +84,18 @@ MODES = {
 }
 INTRADAY = {"range": "5d", "interval": "15m",
             "label": "Intraday · today (resets 17:00 New York ~5–6am SGT, 15-min steps)"}
+# Floor on the intraday fiat display scale. The grid's 0–10 score is RELATIVE —
+# it divides each move by the biggest fiat move on the board (to_scores). On a
+# dead or near-dead market (weekends; the thin minutes just after the 17:00 NY
+# reset) that biggest move can be a stray ~0.01–0.02% tick, which the relative
+# scale then stretches into a full 0/10 reading on otherwise-flat currencies.
+# A small absolute floor stops that. 0.05% was chosen from 1 month of 15-min
+# data: it sits ~3–4× above dead-market noise (closed p90 ≈ 0.02%) yet well
+# below a quiet Asian session (open Asian-hours p5 ≈ 0.08%), so it collapses
+# dead-market cells toward neutral while changing only ~0.3% of real weekday
+# (Asian-hours) readings and ~0 active-session readings. Intraday only — the
+# daily/weekly columns always have meaningful dispersion and are left untouched.
+INTRADAY_SCALE_FLOOR = 0.05
 TIMEFRAME_ORDER = ["intraday", "daily", "weekly"]
 
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -253,7 +265,8 @@ def compute_intraday():
     prev = day_line(days[-2]) if len(days) >= 2 else None
     # grid scores = latest point of today's line
     series_now = {c: col for c, col in today["lines"].items()}
-    return {"label": INTRADAY["label"], "scores": to_scores(series_now),
+    return {"label": INTRADAY["label"],
+            "scores": to_scores(series_now, scale_floor=INTRADAY_SCALE_FLOOR),
             "asof": f'{today["date"]}T{today["times"][-1]}',
             "today": today, "prev": prev}
 
@@ -327,7 +340,7 @@ def arrow(col):
     return "flat"
 
 
-def to_scores(series):
+def to_scores(series, scale_floor=0.0):
     """Latest strength per currency + a 0–10 display score.
 
     The eight FIATS share one scale — the largest current fiat move — so the
@@ -344,7 +357,7 @@ def to_scores(series):
     NOT directly comparable in raw % to the fiats.
     """
     latest = {c: col[-1] for c, col in series.items() if col}
-    fiat_scale = max(1e-9, max(abs(latest[c]) for c in CCYS if c in latest))
+    fiat_scale = max(scale_floor, 1e-9, max(abs(latest[c]) for c in CCYS if c in latest))
     volatile = set(COMMODITIES)                 # XAU, XAG (and later BTC)
     out = {}
     for c, col in series.items():
