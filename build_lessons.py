@@ -49,6 +49,15 @@ SECTIONS = {
                        "currencies and markets. Evergreen macro frameworks for FX traders."),
         "cover": "/og-the-bigger-picture.png",
     },
+    "singapore-money-guides": {
+        "name": "Singapore Money Guides",
+        "tagline": "Plain-English guides for Singapore retail investors.",
+        "index_h1": "Singapore Money Guides",
+        "index_desc": ("Singapore Money Guides — plain-English guides for Singapore retail "
+                       "investors on gold, savings and protecting what you own. Education, "
+                       "not financial advice."),
+        "cover": "/og-guides.png",
+    },
     "fx-drivers": {
         "name": "FX Drivers",
         "index_title": "What Drives Each G10 Currency",

@@ -13,6 +13,7 @@
 - [Behind the Move](https://fxstrength.org/behind-the-move/): explains why currencies moved — the data, central banks, and the story the market believed.
 - [The Bigger Picture](https://fxstrength.org/the-bigger-picture/): the macro forces behind market moves.
 - [FX Drivers](https://fxstrength.org/fx-drivers/): what drives each of the G10 currencies.
+- [Singapore Money Guides](https://fxstrength.org/singapore-money-guides/): plain-English guides for Singapore retail investors on gold, savings and protecting what you own.
 
 ## Notes
 - FXStrength is for education only and is not financial advice or a signal service.
