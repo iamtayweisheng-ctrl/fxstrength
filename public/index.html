@@ -20,7 +20,7 @@
   <meta name="twitter:title" content="Free Live Currency Strength Meter — FX, Gold, Silver & Bitcoin" />
   <meta name="twitter:description" content="See which currencies are strong right now — intraday, daily & weekly, plus gold, silver & Bitcoin. Free." />
   <meta name="twitter:image" content="https://fxstrength.org/og.svg" />
-  <link rel="stylesheet" href="styles.css?v=11" />
+  <link rel="stylesheet" href="styles.css?v=12" />
   <link rel="stylesheet" href="/lessons.css?v=a152af6a" />
   <!-- Decide the announcement bar's visibility BEFORE it paints, so a returning
        visitor who dismissed it never sees it flash then collapse (CLS). Mirrors
@@ -141,6 +141,7 @@
       <span class="logo">▚▚</span> FXStrength
     </div>
     <div class="topbar-right">
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">☰</button>
       <a class="nav-link" href="/behind-the-move/">Behind the Move</a>
       <a class="nav-link" href="/the-bigger-picture/">The Bigger Picture</a>
       <a class="nav-link" href="/fx-drivers/">FX Drivers</a>
@@ -153,6 +154,19 @@
         <span class="ricon">⟳</span> Reload latest
       </button>
     </div>
+    <!-- Mobile-only nav. On phones the inline .nav-link items are hidden; this
+         overlay (opened by #nav-toggle) makes the key pages reachable from the
+         top without pushing the meter down (it is absolutely positioned). -->
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Site menu" hidden>
+      <a href="/">Strength meter</a>
+      <a href="/gold-strength-meter">Gold meter</a>
+      <a href="/bitcoin-strength-meter">Bitcoin meter</a>
+      <a href="/fx-drivers/">FX Drivers</a>
+      <a href="/behind-the-move/">Behind the Move</a>
+      <a href="/the-bigger-picture/">The Bigger Picture</a>
+      <a href="/prop-firm-discount-codes">Prop-firm discount codes</a>
+      <a href="/about/">About</a>
+    </nav>
   </header>
 
   <main>
@@ -537,6 +551,23 @@
     function t(){ b.classList.toggle('show', window.scrollY>600); }
     window.addEventListener('scroll',t,{passive:true}); t();
     b.addEventListener('click',function(){ window.scrollTo({top:0,behavior:'smooth'}); });
+  })();
+  </script>
+  <script>
+  /* Mobile nav toggle. Opens/closes the #mobile-nav overlay; closes on link tap,
+     outside tap, or Escape. Overlay is CSS-hidden on desktop, so this is a no-op there. */
+  (function(){
+    var btn=document.getElementById('nav-toggle'), nav=document.getElementById('mobile-nav');
+    if(!btn||!nav) return;
+    function open(){ nav.hidden=false; nav.classList.add('open'); btn.setAttribute('aria-expanded','true'); }
+    function close(){ nav.classList.remove('open'); btn.setAttribute('aria-expanded','false');
+      setTimeout(function(){ if(!nav.classList.contains('open')) nav.hidden=true; }, 0); }
+    btn.addEventListener('click',function(e){ e.stopPropagation();
+      (nav.classList.contains('open')?close:open)(); });
+    nav.addEventListener('click',function(e){ if(e.target.tagName==='A') close(); });
+    document.addEventListener('click',function(e){
+      if(nav.classList.contains('open') && !nav.contains(e.target) && e.target!==btn) close(); });
+    document.addEventListener('keydown',function(e){ if(e.key==='Escape') close(); });
   })();
   </script>
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>

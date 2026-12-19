@@ -69,6 +69,32 @@ body {
 .topbar-right .nav-link:hover { color: #fbbf24; border-bottom-color: var(--accent); }
 @media (max-width: 560px) { .topbar-right .nav-link { display: none; } }
 
+/* Mobile nav: a hamburger that reveals an overlay of the key pages. Hidden on
+   desktop (the inline .nav-link items are shown there). The panel is absolutely
+   positioned under the sticky header so opening it never pushes the meter down. */
+.nav-toggle {
+  display: none;
+  background: none; border: 1px solid var(--line); color: var(--ink);
+  border-radius: 8px; font-size: 18px; line-height: 1;
+  padding: 4px 9px; cursor: pointer;
+}
+.nav-toggle:hover { border-color: var(--accent); color: var(--accent); }
+.mobile-nav {
+  position: absolute; top: 100%; right: 12px;
+  display: flex; flex-direction: column; min-width: 220px;
+  background: var(--card, #0f1522); border: 1px solid var(--line);
+  border-radius: 12px; padding: 6px; margin-top: 8px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, .45); z-index: 20;
+}
+.mobile-nav[hidden] { display: none; }
+.mobile-nav a {
+  color: var(--ink); text-decoration: none; font-weight: 600; font-size: 15px;
+  padding: 11px 12px; border-radius: 8px;
+}
+.mobile-nav a:hover, .mobile-nav a:focus { background: rgba(245, 158, 11, .12); color: var(--accent); }
+@media (max-width: 560px) { .nav-toggle { display: inline-flex; align-items: center; } }
+@media (min-width: 561px) { .mobile-nav { display: none !important; } }
+
 /* "Behind the Move" explainer + button below the subscription box */
 .btm-promo {
   margin: 18px 0 0; padding: 16px 18px;
