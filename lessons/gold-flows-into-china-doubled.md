@@ -1,7 +1,7 @@
 ---
 section: the-bigger-picture
 title: Gold Flows into China Doubled. Who Is Buying the Gold?
-dek: Shipments nearly doubled as the price fell. Far more gold entered China than anyone has claimed.
+dek: Shipments nearly doubled as the price fell. Far more gold entered China than official figures show.
 slug: gold-flows-into-china-doubled
 date: 2026-12-04
 updated: 2026-12-04
@@ -60,6 +60,8 @@ The pattern over the past four years is particularly interesting.
 :::
 
 *2023–25 net imports are China customs totals. Jan–Sep 2026 uses Hong Kong (net), Swiss and UK export data only, as China's 2026 customs figures are not yet available, so it is a floor and not directly comparable.*
+
+*Domestic mine output for Jan–Sep 2026 is the China Gold Association's figure for gold from domestic raw materials (220.9 tonnes), down about 19% year-on-year. The CGA attributed the fall to mine-safety upgrades and maintenance suspensions at some major projects (CGA, released November 2026). Gold refined from imported raw materials, a separate ~127-tonne CGA series, is excluded here to avoid double-counting with imports.*
 
 The figures show that the unexplained amount was substantial in both 2023 and 2024. It then narrowed considerably in 2025 before reopening in 2026.
 
