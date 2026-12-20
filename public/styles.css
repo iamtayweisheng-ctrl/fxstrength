@@ -82,7 +82,7 @@ body {
 .mobile-nav {
   position: absolute; top: 100%; right: 12px;
   display: flex; flex-direction: column; min-width: 220px;
-  background: var(--card, #0f1522); border: 1px solid var(--line);
+  background: var(--panel); border: 1px solid var(--line);
   border-radius: 12px; padding: 6px; margin-top: 8px;
   box-shadow: 0 12px 30px rgba(0, 0, 0, .45); z-index: 20;
 }
