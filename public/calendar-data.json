@@ -1,124 +1,34 @@
 {
-  "generated": "2026-12-20T00:52:02Z",
+  "generated": "2026-12-21T00:20:39Z",
   "source": "ForexFactory weekly calendar (High-impact)",
   "note": "This week's high-impact events, mapped to the meter's drivers. Context, not signals.",
   "order": [
-    "GBP",
     "USD",
     "CAD",
-    "EUR",
-    "JPY",
-    "AUD",
-    "NZD"
+    "JPY"
   ],
   "currencies": {
     "CAD": [
       {
-        "title": "CPI m/m",
-        "driver": "yield",
-        "driver_label": "Yield advantage",
-        "day": "Mon",
-        "date": "2026-12-14T13:30:00+00:00",
-        "when": "upcoming",
-        "forecast": "-0.4%",
-        "previous": "0.2%",
-        "actual": "",
-        "surprise": null
-      },
-      {
-        "title": "Median CPI y/y",
-        "driver": "yield",
-        "driver_label": "Yield advantage",
-        "day": "Mon",
-        "date": "2026-12-14T13:30:00+00:00",
-        "when": "upcoming",
-        "forecast": "2.1%",
-        "previous": "2.0%",
-        "actual": "",
-        "surprise": null
-      },
-      {
-        "title": "Trimmed CPI y/y",
-        "driver": "yield",
-        "driver_label": "Yield advantage",
-        "day": "Mon",
-        "date": "2026-12-14T13:30:00+00:00",
-        "when": "upcoming",
-        "forecast": "1.9%",
-        "previous": "1.8%",
-        "actual": "",
-        "surprise": null
-      }
-    ],
-    "GBP": [
-      {
-        "title": "Unemployment Rate",
-        "driver": "yield",
-        "driver_label": "Yield advantage",
-        "day": "Tue",
-        "date": "2026-12-15T07:00:00+00:00",
-        "when": "upcoming",
-        "forecast": "4.6%",
-        "previous": "4.6%",
-        "actual": "",
-        "surprise": null
-      },
-      {
-        "title": "CPI y/y",
+        "title": "GDP m/m",
         "driver": "yield",
         "driver_label": "Yield advantage",
         "day": "Wed",
-        "date": "2026-12-16T07:00:00+00:00",
+        "date": "2026-12-23T13:30:00+00:00",
         "when": "upcoming",
-        "forecast": "3.7%",
-        "previous": "3.6%",
-        "actual": "",
-        "surprise": null
-      },
-      {
-        "title": "Monetary Policy Summary",
-        "driver": "yield",
-        "driver_label": "Yield advantage",
-        "day": "Thu",
-        "date": "2026-12-17T12:00:00+00:00",
-        "when": "upcoming",
-        "forecast": "",
-        "previous": "",
-        "actual": "",
-        "surprise": null
-      },
-      {
-        "title": "MPC Official Bank Rate Votes",
-        "driver": "yield",
-        "driver_label": "Yield advantage",
-        "day": "Thu",
-        "date": "2026-12-17T12:00:00+00:00",
-        "when": "upcoming",
-        "forecast": "5-0-4",
-        "previous": "9-0-0",
-        "actual": "",
-        "surprise": null
-      },
-      {
-        "title": "Official Bank Rate",
-        "driver": "yield",
-        "driver_label": "Yield advantage",
-        "day": "Thu",
-        "date": "2026-12-17T12:00:00+00:00",
-        "when": "upcoming",
-        "forecast": "4.25%",
-        "previous": "4.00%",
+        "forecast": "0.2%",
+        "previous": "-0.3%",
         "actual": "",
         "surprise": null
       }
     ],
     "USD": [
       {
-        "title": "Core PPI m/m",
+        "title": "Core PCE Price Index m/m",
         "driver": "yield",
         "driver_label": "Yield advantage",
-        "day": "Tue",
-        "date": "2026-12-15T13:30:00+00:00",
+        "day": "Wed",
+        "date": "2026-12-23T13:30:00+00:00",
         "when": "upcoming",
         "forecast": "0.2%",
         "previous": "0.3%",
@@ -126,151 +36,25 @@
         "surprise": null
       },
       {
-        "title": "PPI m/m",
-        "driver": "yield",
-        "driver_label": "Yield advantage",
-        "day": "Tue",
-        "date": "2026-12-15T13:30:00+00:00",
-        "when": "upcoming",
-        "forecast": "-0.1%",
-        "previous": "0.3%",
-        "actual": "",
-        "surprise": null
-      },
-      {
-        "title": "Core Retail Sales m/m",
+        "title": "Final GDP q/q",
         "driver": "yield",
         "driver_label": "Yield advantage",
         "day": "Wed",
-        "date": "2026-12-16T13:30:00+00:00",
+        "date": "2026-12-23T13:30:00+00:00",
         "when": "upcoming",
-        "forecast": "-0.1%",
-        "previous": "0.6%",
-        "actual": "",
-        "surprise": null
-      },
-      {
-        "title": "Retail Sales m/m",
-        "driver": "yield",
-        "driver_label": "Yield advantage",
-        "day": "Wed",
-        "date": "2026-12-16T13:30:00+00:00",
-        "when": "upcoming",
-        "forecast": "0.0%",
-        "previous": "0.2%",
-        "actual": "",
-        "surprise": null
-      }
-    ],
-    "NZD": [
-      {
-        "title": "GDP q/q",
-        "driver": "yield",
-        "driver_label": "Yield advantage",
-        "day": "Wed",
-        "date": "2026-12-16T21:45:00+00:00",
-        "when": "upcoming",
-        "forecast": "0.5%",
-        "previous": "0.2%",
-        "actual": "",
-        "surprise": null
-      }
-    ],
-    "AUD": [
-      {
-        "title": "Employment Change",
-        "driver": "yield",
-        "driver_label": "Yield advantage",
-        "day": "Wed",
-        "date": "2026-12-17T00:30:00+00:00",
-        "when": "upcoming",
-        "forecast": "21.5K",
-        "previous": "-43.5K",
-        "actual": "",
-        "surprise": null
-      },
-      {
-        "title": "Unemployment Rate",
-        "driver": "yield",
-        "driver_label": "Yield advantage",
-        "day": "Wed",
-        "date": "2026-12-17T00:30:00+00:00",
-        "when": "upcoming",
-        "forecast": "4.9%",
-        "previous": "4.9%",
-        "actual": "",
-        "surprise": null
-      }
-    ],
-    "EUR": [
-      {
-        "title": "Main Refinancing Rate",
-        "driver": "yield",
-        "driver_label": "Yield advantage",
-        "day": "Thu",
-        "date": "2026-12-17T13:15:00+00:00",
-        "when": "upcoming",
-        "forecast": "2.90%",
-        "previous": "2.65%",
-        "actual": "",
-        "surprise": null
-      },
-      {
-        "title": "Monetary Policy Statement",
-        "driver": "yield",
-        "driver_label": "Yield advantage",
-        "day": "Thu",
-        "date": "2026-12-17T13:15:00+00:00",
-        "when": "upcoming",
-        "forecast": "",
-        "previous": "",
-        "actual": "",
-        "surprise": null
-      },
-      {
-        "title": "ECB Press Conference",
-        "driver": "yield",
-        "driver_label": "Yield advantage",
-        "day": "Thu",
-        "date": "2026-12-17T13:45:00+00:00",
-        "when": "upcoming",
-        "forecast": "",
-        "previous": "",
+        "forecast": "4.3%",
+        "previous": "4.3%",
         "actual": "",
         "surprise": null
       }
     ],
     "JPY": [
       {
-        "title": "BOJ Policy Rate",
+        "title": "BOJ Gov Ueda Speaks",
         "driver": "yield",
         "driver_label": "Yield advantage",
-        "day": "Thu",
-        "date": "2026-12-18T02:53:00+00:00",
-        "when": "upcoming",
-        "forecast": "<1.50%",
-        "previous": "<1.25%",
-        "actual": "",
-        "surprise": null
-      },
-      {
-        "title": "Monetary Policy Statement",
-        "driver": "yield",
-        "driver_label": "Yield advantage",
-        "day": "Thu",
-        "date": "2026-12-18T02:53:00+00:00",
-        "when": "upcoming",
-        "forecast": "",
-        "previous": "",
-        "actual": "",
-        "surprise": null
-      },
-      {
-        "title": "BOJ Press Conference",
-        "driver": "yield",
-        "driver_label": "Yield advantage",
-        "day": "Fri",
-        "date": "2026-12-18T06:30:00+00:00",
+        "day": "Wed",
+        "date": "2026-12-24T01:05:00+00:00",
         "when": "upcoming",
         "forecast": "",
         "previous": "",
