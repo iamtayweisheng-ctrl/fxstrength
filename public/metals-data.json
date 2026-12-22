@@ -1,17 +1,17 @@
 {
   "_metals_note": "Principled weights (established gold/silver macro), not yet data-calibrated. Real yields dominant, USD second, risk-off (haven) third. Silver more risk-sensitive; its risk relationship is least certain \u2014 recalibrate when price data available.",
-  "as_of_metals": "2026-12-16",
-  "generated": "2026-12-18T01:20:17Z",
+  "as_of_metals": "2026-12-18",
+  "generated": "2026-12-22T02:36:17Z",
   "metals_periods": {
     "daily": {
       "XAU": {
-        "tilt": 0.0,
+        "tilt": -0.5,
         "drivers": [
           {
             "key": "realyield",
             "label": "Real yields (US 10Y)",
-            "colour": "green",
-            "reason": "Real yields falling \u2014 supports XAU",
+            "colour": "amber",
+            "reason": "Real yields roughly flat",
             "weight": 0.5,
             "beta": 0.5
           },
@@ -34,13 +34,13 @@
         ]
       },
       "XAG": {
-        "tilt": -0.18,
+        "tilt": -0.63,
         "drivers": [
           {
             "key": "realyield",
             "label": "Real yields (US 10Y)",
-            "colour": "green",
-            "reason": "Real yields falling \u2014 supports XAG",
+            "colour": "amber",
+            "reason": "Real yields roughly flat",
             "weight": 0.4,
             "beta": 0.45
           },
@@ -65,7 +65,7 @@
     },
     "weekly": {
       "XAU": {
-        "tilt": -0.6,
+        "tilt": -0.8,
         "drivers": [
           {
             "key": "realyield",
@@ -86,15 +86,15 @@
           {
             "key": "risk",
             "label": "Risk sentiment",
-            "colour": "green",
-            "reason": "Risk-off \u2014 supports XAU (haven)",
+            "colour": "amber",
+            "reason": "Risk sentiment roughly flat",
             "weight": 0.2,
             "beta": 0.2
           }
         ]
       },
       "XAG": {
-        "tilt": -0.38,
+        "tilt": -0.73,
         "drivers": [
           {
             "key": "realyield",
@@ -107,8 +107,8 @@
           {
             "key": "risk",
             "label": "Risk sentiment",
-            "colour": "green",
-            "reason": "Risk-off \u2014 supports XAG (haven)",
+            "colour": "amber",
+            "reason": "Risk sentiment roughly flat",
             "weight": 0.35,
             "beta": 0.35
           },
