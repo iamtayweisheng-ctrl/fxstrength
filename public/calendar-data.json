@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T02:29:51Z",
+  "generated": "2026-12-25T01:13:15Z",
   "source": "ForexFactory weekly calendar (High-impact)",
   "note": "This week's high-impact events, mapped to the meter's drivers. Context, not signals.",
   "order": [
@@ -54,7 +54,7 @@
         "driver": "yield",
         "driver_label": "Yield advantage",
         "day": "Wed",
-        "date": "2026-12-24T01:05:00+00:00",
+        "date": "2026-12-24T03:44:00+00:00",
         "when": "upcoming",
         "forecast": "",
         "previous": "",
