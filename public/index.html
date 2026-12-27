@@ -20,7 +20,7 @@
   <meta name="twitter:title" content="Free Live Currency Strength Meter — FX, Gold, Silver & Bitcoin" />
   <meta name="twitter:description" content="See which currencies are strong right now — intraday, daily & weekly, plus gold, silver & Bitcoin. Free." />
   <meta name="twitter:image" content="https://fxstrength.org/og.svg" />
-  <link rel="stylesheet" href="styles.css?v=13" />
+  <link rel="stylesheet" href="styles.css?v=14" />
   <link rel="stylesheet" href="/lessons.css?v=a152af6a" />
   <!-- Decide the announcement bar's visibility BEFORE it paints, so a returning
        visitor who dismissed it never sees it flash then collapse (CLS). Mirrors
@@ -237,15 +237,30 @@
       <p class="byline">Built and maintained by <strong>Vincent</strong>, Singapore · Data: Yahoo Finance, refreshed about every 15 min · <a href="/about/">About</a></p>
     </section>
 
-    <!-- Internal link to the verified codes page. NO affiliate links on the homepage
-         (FTMO per-page ruling, 10 Oct) — internal link only. Plausible 'CodesBox'. -->
-    <aside class="codes-box" id="codes-box">
-      <div class="cb-copy">
-        <span class="cb-badge">Prop traders</span>
-        <p class="cb-line">Doing a prop challenge? See our verified discount codes.</p>
+    <!-- Partner block: compact, directly under the grid so mobile sees it right after
+         the grid. Competitor affiliate links only — NO FTMO affiliate link here, so the
+         FTMO per-page rule (clause 3.3.2(iii), ruled in writing by FTMO 2026-10-10) is
+         not triggered (same basis as the multi-firm prop page). Independent-reviewer
+         positioning; disclosure label; no rankings, no profit claims. -->
+    <section class="partner-block" id="partner-block" aria-label="Prop firm partner offers">
+      <div class="pb-head">
+        <h2>Doing a prop challenge?</h2>
+        <span class="pb-disc">Partner links — we may earn a commission.</span>
       </div>
-      <a class="cb-link" id="codes-box-link" href="/prop-firm-discount-codes">Verified discount codes →</a>
-    </aside>
+      <div class="pb-cards pb-cards-2">
+        <div class="pb-card">
+          <span class="pb-firm">FundedNext</span>
+          <span class="pb-benefit">Partner link — no code needed.</span>
+          <a class="pb-btn" href="https://fundednext.com/?fpr=FXSTRENGTH" target="_blank" rel="sponsored noopener" data-firm="fundednext" data-placement="home-block">Go to FundedNext →</a>
+        </div>
+        <div class="pb-card">
+          <span class="pb-firm">E8 Markets</span>
+          <span class="pb-benefit">Partner link — no code needed.</span>
+          <a class="pb-btn" href="https://e8markets.com/d/A07708C3" target="_blank" rel="sponsored noopener" data-firm="e8" data-placement="home-block">Go to E8 →</a>
+        </div>
+      </div>
+      <a class="pb-all" href="/prop-firm-discount-codes">All prop firm deals →</a>
+    </section>
 
     <section class="charts">
       <div class="charts-head">
@@ -574,6 +589,7 @@
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
   <script defer src="app.js?v=11"></script>
   <script src="waitlist-cta.js?v=1" defer></script>
+  <script src="affiliate-track.js?v=1" defer></script>
   <script>
   /* Homepage pick-a-pair: pull the cheat cards from the FX Drivers page (one source
      of truth) and run the picker. Stays hidden if the fetch fails — never breaks the page. */
