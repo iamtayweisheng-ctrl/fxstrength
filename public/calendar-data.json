@@ -1,60 +1,18 @@
 {
-  "generated": "2026-12-27T01:25:56Z",
+  "generated": "2026-12-28T00:54:24Z",
   "source": "ForexFactory weekly calendar (High-impact)",
   "note": "This week's high-impact events, mapped to the meter's drivers. Context, not signals.",
   "order": [
-    "USD",
-    "CAD",
-    "JPY"
+    "USD"
   ],
   "currencies": {
-    "CAD": [
-      {
-        "title": "GDP m/m",
-        "driver": "yield",
-        "driver_label": "Yield advantage",
-        "day": "Wed",
-        "date": "2026-12-23T13:30:00+00:00",
-        "when": "upcoming",
-        "forecast": "0.2%",
-        "previous": "-0.3%",
-        "actual": "",
-        "surprise": null
-      }
-    ],
     "USD": [
       {
-        "title": "Core PCE Price Index m/m",
+        "title": "FOMC Meeting Minutes",
         "driver": "yield",
         "driver_label": "Yield advantage",
         "day": "Wed",
-        "date": "2026-12-23T13:30:00+00:00",
-        "when": "upcoming",
-        "forecast": "0.2%",
-        "previous": "0.3%",
-        "actual": "",
-        "surprise": null
-      },
-      {
-        "title": "Final GDP q/q",
-        "driver": "yield",
-        "driver_label": "Yield advantage",
-        "day": "Wed",
-        "date": "2026-12-23T13:30:00+00:00",
-        "when": "upcoming",
-        "forecast": "4.3%",
-        "previous": "4.3%",
-        "actual": "",
-        "surprise": null
-      }
-    ],
-    "JPY": [
-      {
-        "title": "BOJ Gov Ueda Speaks",
-        "driver": "yield",
-        "driver_label": "Yield advantage",
-        "day": "Wed",
-        "date": "2026-12-24T03:44:00+00:00",
+        "date": "2026-12-30T19:00:00+00:00",
         "when": "upcoming",
         "forecast": "",
         "previous": "",
