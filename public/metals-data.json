@@ -1,11 +1,11 @@
 {
   "_metals_note": "Principled weights (established gold/silver macro), not yet data-calibrated. Real yields dominant, USD second, risk-off (haven) third. Silver more risk-sensitive; its risk relationship is least certain \u2014 recalibrate when price data available.",
-  "as_of_metals": "2026-12-22",
-  "generated": "2026-12-28T01:59:45Z",
+  "as_of_metals": "2026-12-24",
+  "generated": "2026-12-29T03:32:29Z",
   "metals_periods": {
     "daily": {
       "XAU": {
-        "tilt": -0.5,
+        "tilt": -0.2,
         "drivers": [
           {
             "key": "realyield",
@@ -18,8 +18,8 @@
           {
             "key": "usd",
             "label": "US dollar",
-            "colour": "red",
-            "reason": "Dollar firming \u2014 weighs on XAU",
+            "colour": "amber",
+            "reason": "Dollar roughly flat",
             "weight": 0.3,
             "beta": 0.3
           },
@@ -34,7 +34,7 @@
         ]
       },
       "XAG": {
-        "tilt": -0.63,
+        "tilt": -0.35,
         "drivers": [
           {
             "key": "realyield",
@@ -55,8 +55,8 @@
           {
             "key": "usd",
             "label": "US dollar",
-            "colour": "red",
-            "reason": "Dollar firming \u2014 weighs on XAG",
+            "colour": "amber",
+            "reason": "Dollar roughly flat",
             "weight": 0.25,
             "beta": 0.28
           }
