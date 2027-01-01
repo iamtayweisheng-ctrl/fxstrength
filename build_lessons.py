@@ -278,6 +278,13 @@ def directive_html(name, attrs, inner_lines, ctx):
             f'<div class="summary-card"><h3>{inline(t)}</h3>{render_blocks(b)}</div>'
             for t, b in cards)
         return f'<div class="summary-cards">{html_cards}</div>'
+    if name == "chart":
+        # Raw inline SVG passthrough + optional caption. SVG should use
+        # currentColor (inherits --ink) + explicit accent colours so it themes.
+        cap = attrs.get("caption", "")
+        figcap = f"<figcaption>{inline(cap)}</figcaption>" if cap else ""
+        svg = "\n".join(inner_lines)
+        return f'<figure class="lesson-figure chart">{svg}{figcap}</figure>'
     if name == "quote":
         return f'<blockquote class="pullquote">{render_blocks(inner_lines)}</blockquote>'
     if name == "flow":

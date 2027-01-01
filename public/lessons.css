@@ -200,6 +200,19 @@ html.annobar-dismissed .annobar { display: none; }
 }
 .lesson-figure figcaption { margin-top: 8px; font-size: 13px; color: var(--muted); text-align: center; }
 
+/* ── inline SVG charts (:::chart) ────────────────────── */
+.lesson-figure.chart {
+  background: var(--panel); border: 1px solid var(--line);
+  border-radius: var(--radius); padding: 18px 18px 14px;
+}
+.lesson-figure.chart::after { content: none; }
+.lesson-figure.chart svg { width: 100%; height: auto; display: block; color: var(--ink); }
+.lesson-figure.chart .c-title { font-size: 14px; font-weight: 700; fill: var(--ink); }
+.lesson-figure.chart .c-lab { font-size: 12.5px; fill: var(--ink); }
+.lesson-figure.chart .c-val { font-size: 12.5px; font-weight: 700; fill: var(--ink); }
+.lesson-figure.chart .c-mut { font-size: 11.5px; fill: var(--muted); }
+.lesson-figure.chart .c-axis { stroke: var(--line); stroke-width: 1; }
+
 /* fullscreen zoom overlay */
 .lightbox {
   position: fixed; inset: 0; z-index: 1000; cursor: zoom-out;
