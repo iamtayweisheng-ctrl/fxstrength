@@ -5,13 +5,21 @@ seo_title: "2027: The World My Children Will Inherit"
 dek: A Singapore parent on rising defence spending, connected conflicts, debt and inequality — and what it means for how families prepare financially in 2027.
 slug: 2027-the-world-my-children-will-inherit
 date: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 kicker: Singapore Money Guides
 description: "A Singapore parent on rising defence spending, connected conflicts, debt and inequality, and what it means for how families prepare financially in 2027."
 summary: "As 2027 approaches, a Singapore parent weighs rising defence budgets, increasingly connected conflicts, a shifting world order, heavy government debt and widening inequality — and what all of it means for how an ordinary family prepares financially and raises resilient children."
 ---
 
 As we prepare to welcome a new year, I find myself wondering what kind of world my children will inherit, and what it means for how Singapore families like mine think about money and security.
+
+:::insight tag="Update, 30 December 2026"
+A day after this article was published, the United States carried out airstrikes on a naval shipyard in Havana. Cuba has not responded militarily, but it has cut its remaining diplomatic ties with Washington and ordered American diplomats to leave. The strike has drawn widespread international condemnation. ([AP via OPB](https://www.opb.org/article/2026/12/28/us-strikes-cuba-in-a-major-escalation-after-threatening-the-island-for-months/))
+
+What stands out to me is not only the risk of another conflict, but what it says about the changing international order. The United States has long been seen as a guarantor of global security. When it uses force this readily, even countries that rely on it have reason to rethink their assumptions.
+
+This is exactly the uncertainty I had in mind when I wrote this piece. The world is getting harder to predict, and the decisions of major powers rarely stay within their borders.
+:::
 
 I have two young children, and increasingly, I worry about the world they will grow up in. Not just the opportunities they will have, but the risks they may face as they become adults.
 
@@ -240,3 +248,5 @@ Perhaps that is the most any of us can do as we enter 2027: hope for a better wo
 5. [Pew Research Center — Trends in income and wealth inequality (2026)](https://www.pewresearch.org/social-trends/2026/10/14/trends-in-income-and-wealth-inequality-2026/).
 
 6. [Singapore Ministry of Finance — Our assets and liabilities](https://www.mof.gov.sg/policies/reserves/our-assets-and-liabilities/).
+
+7. [AP via OPB — US strikes Cuba in a major escalation (28 December 2026)](https://www.opb.org/article/2026/12/28/us-strikes-cuba-in-a-major-escalation-after-threatening-the-island-for-months/).

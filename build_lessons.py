@@ -839,7 +839,7 @@ def write_sitemap(arts):
         if any(sec_of(m) == sec for m in arts):
             rows.append((f"{SITE}/{sec}/", today, "weekly", "0.7"))
     for m in arts:
-        rows.append((f"{SITE}/{sec_of(m)}/{m['slug']}", m.get("date", today), "monthly", "0.8"))
+        rows.append((f"{SITE}/{sec_of(m)}/{m['slug']}", m.get("updated") or m.get("date", today), "monthly", "0.8"))
     body = "\n".join(
         f"  <url>\n    <loc>{html.escape(loc)}</loc>\n    <lastmod>{lm}</lastmod>"
         f"\n    <changefreq>{freq}</changefreq>\n    <priority>{prio}</priority>\n  </url>"
